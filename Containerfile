@@ -5,7 +5,7 @@
 # BUILD_SERVER_VERSION when upgrading. Change the value below to build a
 # different tag; the latest v11 release is pinned here on purpose.
 ARG BUILD_SERVER_VERSION=1.26.10
-ARG MATTERMOST_VERSION=v11.11.4
+ARG MATTERMOST_VERSION=v11.11.5
 
 FROM mattermost/mattermost-build-server:${BUILD_SERVER_VERSION} AS builder
 
